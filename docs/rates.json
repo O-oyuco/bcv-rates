@@ -1,13 +1,9 @@
 {
   "vigente": {
-    "usd": 939.7554,
-    "eur": 1009.71079197,
-    "fecha_valor": "2026-12-16"
-  },
-  "proxima": {
     "usd": 939.9151,
     "eur": 1005.04181727,
     "fecha_valor": "2026-12-17"
   },
-  "actualizado_el": "2026-12-17T00:46:01.309Z"
+  "proxima": null,
+  "actualizado_el": "2026-12-17T10:53:12.766Z"
 }
