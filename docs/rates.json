@@ -4,6 +4,10 @@
     "eur": 1015.2071976,
     "fecha_valor": "2026-12-22"
   },
-  "proxima": null,
-  "actualizado_el": "2026-12-22T11:18:50.510Z"
+  "proxima": {
+    "usd": 948.9664,
+    "eur": 1015.76414489,
+    "fecha_valor": "2026-12-23"
+  },
+  "actualizado_el": "2026-12-22T23:41:55.588Z"
 }
